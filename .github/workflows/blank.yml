@@ -18,7 +18,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - name: Unzip project
-        run: unzip -q ControlCenter-fixed.zip -d project
+        run: unzip -q ControlCenter-fixed22.zip -d project
       - name: Build debug APK
         run: gradle -p project --no-daemon --stacktrace :app:assembleDebug
       - uses: actions/upload-artifact@v4
